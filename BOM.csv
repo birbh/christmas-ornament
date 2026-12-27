@@ -1,0 +1,12 @@
+﻿Designator,Footprint,Quantity,Value,Price,Link
+C1,C_Disc_D7.5mm_W2.5mm_P5.00mm,1,0.01uf,$.5,https://shorturl.at/UFvNm
+C2,CP_Radial_D5.0mm_P2.00mm,1,1uf,$.5,https://shorturl.at/XiRCu
+"D1, D10, D2, D3, D4, D5, D6, D7, D8, D9",LED_D3.0mm,10,LED,$1.5,https://www.giganepal.com/product/5mm-led-green/
+J1,PinHeader_1x02_P2.54mm_Vertical,1,Conn_01x02_Socket,$1.5,https://shorturl.at/9HSyK
+R1,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,1k,$.3,https://shorturl.at/QWyFL
+R2,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,470,$.4,https://shorturl.at/Fi0v0
+RV1,Potentiometer_Vishay_T93YA_Vertical,1,50k,$.3,https://ghumtipasal.com.np/product/multi-turn-trimmer-potentiometer
+U1,DIP-8_W7.62mm,1,NE555P,$.4,https://h1.nu/1JTuZ
+U2,N16,1,4017,$.8,https://h1.nu/1DQPV
+,Pcb Fabrication,1,,$13(to nepal),
+,,,,~$20,
